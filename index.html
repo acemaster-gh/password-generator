@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator
+    </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- 1. DARK MODE BUTTON IN NAVBAR -->
+
+    <header class="header">
+        <nav class="navbar">
+            <ul class="navlist">
+                <li><button>dark mode</button></li>
+
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+        <!-- 2. HEADER  -->
+
+        <h1 class="header">Password Generator</h1>
+
+        <!-- 3. PASSWORD LENGTH SLIDER  -->
+
+        <div class="slider">
+            <label for="length">Length :</label>
+            <input type="range" name="length" id="length" min="8" max="32" value="15">
+            <span id="length-display">8</span>
+
+        </div>
+
+
+        <!-- 4. PASSWORD CHARACTER SELECTOR  -->
+
+
+        <div class="characters-selectors">
+
+            <input type="checkbox" name="uppercase" id="uppercase" checked>
+            <label for="uppercase">Uppercase (A-Z)</label>
+
+            <input type="checkbox" name="lowercase" id="lowercase" checked>
+            <label for="lowercase">Lowercase (a-z)</label>
+
+            <input type="checkbox" name="numbers" id="numbers" checked>
+
+            <label for="numbers">Numbers (0-9) </label>
+
+            <input type="checkbox" name="symbols" id="symbols" checked>
+            <label for="symbols">Symbols (!@#$)</label>
+
+        </div>
+
+        <!-- 5. PASSWORD GENERATE AND COPY BUTTONS  -->
+
+        <div>
+            <div class="generated-password">
+                <label for="password">
+                    Generated Password :
+                </label>
+                <p id="password"></p>
+            </div>
+            <button id="generate-password">Generate Password</button>
+            <button id="copy-password">Copy Password</button>
+
+
+        </div>
+
+
+    </main>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
