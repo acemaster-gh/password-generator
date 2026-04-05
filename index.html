@@ -15,7 +15,7 @@
     <header class="header">
         <nav class="navbar">
             <ul class="navlist">
-                <li><button>dark mode</button></li>
+                <li><button id="dark-mode">Dark mode</button></li>
 
             </ul>
         </nav>
@@ -25,13 +25,13 @@
     <main>
         <!-- 2. HEADER  -->
 
-        <h1 class="header">Password Generator</h1>
+        <h1 class="heading">Password Generator</h1>
 
         <!-- 3. PASSWORD LENGTH SLIDER  -->
 
         <div class="slider">
             <label for="length">Length :</label>
-            <input type="range" name="length" id="length" min="8" max="32" value="15">
+            <input type="range" name="length" id="length" min="8" max="32" value="8">
             <span id="length-display">8</span>
 
         </div>
@@ -49,7 +49,6 @@
             <label for="lowercase">Lowercase (a-z)</label>
 
             <input type="checkbox" name="numbers" id="numbers" checked>
-
             <label for="numbers">Numbers (0-9) </label>
 
             <input type="checkbox" name="symbols" id="symbols" checked>
@@ -61,14 +60,13 @@
 
         <div>
             <div class="generated-password">
-                <label for="password">
-                    Generated Password :
-                </label>
-                <p id="password"></p>
+                <p id="password">Click Generate Password</p>
             </div>
-            <button id="generate-password">Generate Password</button>
-            <button id="copy-password">Copy Password</button>
 
+            <div class="button-container">
+                <button id="generate-password">Generate Password</button>
+                <button id="copy-password">Copy Password</button>
+            </div>
 
         </div>
 

@@ -24,6 +24,7 @@ const DOM = {
     generatedPassword: document.querySelector('#password'),
     generateBtn: document.querySelector('#generate-password'),
     copyBtn: document.querySelector('#copy-password'),
+    darkModeBtn: document.querySelector('#dark-mode'),
 
 }
 
@@ -73,7 +74,10 @@ if (allowedChars === "" ) { DOM.generatedPassword.innerText = "Select an option!
     // RENDER FUNCTION
 function render() {
   DOM.lengthDisplay.textContent = state.passwordLength;
-  DOM.generatedPassword.textContent = state.generatedPassword;
+ 
+  if(state.generatedPassword !== ""){
+     DOM.generatedPassword.textContent = state.generatedPassword;
+  }
 
 }
 
@@ -105,6 +109,22 @@ DOM.checkboxNumbers.addEventListener('change', () => {
 });
 DOM.checkboxSymbols.addEventListener('change', () => {
   state.includeSymbols = DOM.checkboxSymbols.checked;
+});
+
+//  DARK MODE
+
+DOM.darkModeBtn.addEventListener('click', () => {
+  //toggle dark mode
+  document.body.classList.toggle('dark-mode');
+
+  //this changes the text of the button 
+
+  if (document.body.classList.contains('dark-mode')) {
+    DOM.darkModeBtn.innerText = "Light Mode";          
+  } else {
+    DOM.darkModeBtn.innerText = "Dark Mode";
+  }
+
 });
 
 
